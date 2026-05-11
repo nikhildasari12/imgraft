@@ -19,6 +19,6 @@ __version__ = "0.1.0"
 
 from imgraft.curator  import Curator, CurationResult
 from imgraft.embed    import CLIPEmbedder
-from imgraft.inspect  import cluster_grid, export_by_cluster
+from imgraft.inspector import cluster_grid, export_by_cluster
 
 __all__ = ["Curator", "CurationResult", "CLIPEmbedder", "cluster_grid", "export_by_cluster"]

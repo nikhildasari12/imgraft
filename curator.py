@@ -147,7 +147,7 @@ class CurationResult:
         n_per_side: int = 5,
     ):
         """Save a PNG contact sheet per cluster — centroid vs random sample side by side."""
-        from imgraft.inspect import cluster_grid
+        from imgraft.inspector import cluster_grid
         cluster_grid(
             paths=self.paths,
             embeddings=self.embeddings,
@@ -164,7 +164,7 @@ class CurationResult:
         copy: bool = True,
     ):
         """Export images into cluster_NNN/core/ and cluster_NNN/diverse/ and noise/ folders."""
-        from imgraft.inspect import export_by_cluster
+        from imgraft.inspector import export_by_cluster
         export_by_cluster(
             paths=self.paths,
             embeddings=self.embeddings,

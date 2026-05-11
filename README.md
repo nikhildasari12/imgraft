@@ -12,7 +12,7 @@ imgraft helps you clean, balance, and curate any messy image dataset — no labe
 
 ## How it works
 
-![imgraft pipeline](docs/pipeline.png)
+![imgraft pipeline](pipeline.png)
 
 Five stages — all automatic:
 
